@@ -1,0 +1,193 @@
+192
+groupSettingsTitle: Group Settings  →  Group settings
+groupInfoSection: Group Info  →  Group info
+inviteSection: Invite Members  →  Invite members
+membersAndAdminsSection: Members & Admins  →  Members & admins
+invalidInviteTitle: Invalid Invite  →  Invalid invite
+profileScreenTitle: My Profile, Place & QR  →  My profile, place & QR
+profileMyQrBtn: My QR Code  →  My QR code
+profileShareQrBtn: Share QR Link  →  Share QR link
+profileIdentitySection: Identity & Role  →  Identity & role
+profileRoleLabel: Pilgrim Role  →  Pilgrim role
+profileMyPlaceTitle: My Place (Hotel / Home / Tent)  →  My place (hotel / home / tent)
+profilePlaceNameLabel: Place Name (English)  →  Place name (English)
+profilePlaceArLabel: Place Address (Arabic for Haram Security)  →  Place address (Arabic for Haram security)
+profilePlaceRoomLabel: Room / Tent Number  →  Room / tent number
+profileApplyCoordsBtn: Apply Coordinates  →  Apply coordinates
+profileEmergencySection: Emergency & Medical Card  →  Emergency & medical card
+profileLanguageLabel: App Language  →  App language
+profileSaveAllBtn: Save Profile & Update Cards  →  Save profile & update cards
+profileSavedTitle: Saved Offline  →  Saved offline
+profileElderlyPromptTitle: Enable Elderly Easy Mode?  →  Enable elderly easy mode?
+profileElderlyEnable: Enable Elderly Mode  →  Enable elderly mode
+friendsScanQrBtn: Scan Friend QR  →  Scan friend QR
+friendsShowMyQrBtn: Share My QR  →  Share my QR
+friendsIncomingHeader: Friend Requests  →  Friend requests
+friendsOutgoingHeader: Sent Requests (7-day validity)  →  Sent requests (7-day validity)
+friendsListHeader: My Offline Friends  →  My offline friends
+friendsInviteGroupBtn: Invite to Group  →  Invite to group
+friendsNearbyHeader: People Near You  →  People near you
+friendsBlockedHeader: Blocked Users  →  Blocked users
+friendsGrantCameraBtn: Allow Camera  →  Allow camera
+friendsVerifyQrBtn: Verify Profile Link  →  Verify profile link
+friendsScanAgainBtn: Scan Again  →  Scan again
+friendsConfirmAddBtn: Add Friend Now  →  Add friend now
+friendsSendRequestBtn: Send Mesh Friend Request  →  Send mesh friend request
+friendsAddedTitle: Friend Added  →  Friend added
+tmbTitle: Take Me Back  →  Take me back
+tmbSetHotelAction: Set My Hotel Pin  →  Set my hotel pin
+tmbUseNearestGateAction: Pick a Haram Gate  →  Pick a Haram gate
+heatMedScreenTitle: Heat & Medical Safety  →  Heat & medical safety
+hydrationDrinkNowBtn: I Drank Water  →  I drank water
+heatFirstAidBtn: Heat-Stroke First Aid  →  Heat-stroke first aid
+medCardOpenBtn: Lock-Screen Medical Card  →  Lock-screen medical card
+waterReminderHeading: Water Reminders  →  Water reminders
+waterLogDrinkBtn: Log Water Drink Now  →  Log water drink now
+waterNotifTitle: Drink Water (Hydration Reminder)  →  Drink water (hydration reminder)
+medRemindersHeading: Medicine Reminders  →  Medicine reminders
+medSaveBtn: Save Medicine Reminder  →  Save medicine reminder
+medNotifTitle: Medicine Reminder  →  Medicine reminder
+medInvalidTitle: Check Medicine Details  →  Check medicine details
+shadeZamzamHeading: Shade & Zamzam Points  →  Shade & Zamzam points
+clinicsHeading: Nearest Clinics & Hospitals (Offline)  →  Nearest clinics & hospitals (offline)
+heatFirstAidTitle: Heat-Stroke First Aid  →  Heat-stroke first aid
+heatCall911Label: Call Saudi Emergency: 911  →  Call Saudi emergency: 911
+heatSignsHeading: Warning Signs  →  Warning signs
+heatDoHeading: What To Do Immediately  →  What to do immediately
+heatDontHeading: What NOT To Do  →  What NOT to do
+medCardScreenTitle: Emergency Medical Card  →  Emergency medical card
+medCardExportBtn: Export Lock-Screen PNG  →  Export lock-screen PNG
+medCardExportFallbackTitle: Medical Card Ready  →  Medical card ready
+medCardEditProfileBtn: Edit Medical Info in Profile  →  Edit medical info in profile
+medCardPrivacyHeading: Lock-Screen Privacy Controls  →  Lock-screen privacy controls
+phraseTitle: Offline Phrase Cards  →  Offline phrase cards
+phraseShowPoliceBtn: Show to Police / Security  →  Show to police / security
+phraseSignGlossaryBtn: Haram Sign Glossary  →  Haram sign glossary
+phraseAddHotelPrompt: Add your hotel in Profile  →  Add your hotel in profile
+phraseAddPhonePrompt: Add emergency phone in Profile  →  Add emergency phone in profile
+policeCardReadyTitle: Card Ready  →  Card ready
+hajjPlannerTitle: Hajj Days 8–13 Planner  →  Hajj days 8–13 planner
+hajjDay10OrderTitle: Day 10 Order of Rites (Yawm al-Nahr)  →  Day 10 order of rites (Yawm al-Nahr)
+hajjDay10Step1Title: 1. Stone Jamrat al-Aqabah  →  1. Stone jamrat al-Aqabah
+hajjDay10Step2Title: 2. Hady (Sacrifice)  →  2. Hady (sacrifice)
+hajjDay10Step3Title: 3. Halq or Taqsir (Hair)  →  3. Halq or Taqsir (hair)
+hajjJamaratTitle: Jamarat Pebble Counter  →  Jamarat pebble counter
+hajjResetBtn: Reset Jamarat Counter  →  Reset Jamarat counter
+hajjResetConfirmTitle: Reset Jamarat Counter?  →  Reset Jamarat counter?
+hajjSaiCardTitle: Sa’i Reminder (Safa & Marwah)  →  Sa’i reminder (Safa & Marwah)
+hajjBadalTitle: Hajj al-Badal (On Someone’s Behalf)  →  Hajj al-Badal (on someone’s behalf)
+hajjGuidesModalTitle: Ritual & Accessibility Guides  →  Ritual & accessibility guides
+hajjMahramNoticeTitle: Mahram & Travel Regulations  →  Mahram & travel regulations
+hajjWomenPracticalTitle: Practical Guidance for Women  →  Practical guidance for women
+vaultTitle: Documents & Permit Vault  →  Documents & permit vault
+vaultUnlockBtn: Unlock Vault  →  Unlock vault
+vaultUnlockPrompt: Unlock Offline Document Vault  →  Unlock offline document vault
+vaultOpenShareBtn: Open / Share  →  Open / share
+lfScreenTitle: Lost & Found Guide  →  Lost & found guide
+lfEmergencyTitle: Saudi Unified Emergency: 911  →  Saudi unified emergency: 911
+lfProtoPassportTitle: Lost Passport  →  Lost passport
+lfProtoPhoneTitle: Lost Phone  →  Lost phone
+lfProtoBagTitle: Lost Bag or Wheelchair  →  Lost bag or wheelchair
+lfOpenMapBtn: Open direction in Maps  →  Open direction in maps
+safetyScreenTitle: Taxis, Transport & Safety  →  Taxis, transport & safety
+safetyChecklistHeading: Pilgrim Safety Checklist  →  Pilgrim safety checklist
+safetyTransportHeading: Official & Well-Known Transport  →  Official & well-known transport
+moneyTitle: Pilgrim Money Tools  →  Pilgrim money tools
+moneyCustomRateTitle: Custom Rate  →  Custom rate
+moneyPeopleTitle: Group Members  →  Group members
+moneyAddExpenseTitle: Add Expense  →  Add expense
+moneySaveExpenseBtn: Add Expense  →  Add expense
+moneySettleUpTitle: Balances & Settle-Up (SAR)  →  Balances & settle-up (SAR)
+timingsScreenTitle: Prayer & Crowd Timings  →  Prayer & crowd timings
+timingsAdhanTitle: Prayer Times & Countdown  →  Prayer times & countdown
+timingsCrowdTitle: Crowd by Hour (Typical)  →  Crowd by hour (typical)
+timingsNusukTitle: Nusuk Permit Reminders  →  Nusuk permit reminders
+timingsAddPermitBtn: Save Permit Reminder  →  Save permit reminder
+familyLiveTitle: Family Live View  →  Family live view
+journalScreenTitle: Pilgrimage Journal & Keepsake  →  Pilgrimage journal & keepsake
+journalNewTitle: New Offline Reflection  →  New offline reflection
+journalEditTitle: Edit Entry  →  Edit entry
+journalSaveBtn: Save Entry  →  Save entry
+keepsakeSectionTitle: Personal Pilgrimage Keepsake  →  Personal pilgrimage keepsake
+keepsakePersonalHeading: Personal Keepsake  →  Personal keepsake
+keepsakeShareBtn: Share Personal Keepsake  →  Share personal keepsake
+takeMeBackAction: Take Me Back  →  Take me back
+sosTitle: Emergency SOS & Lost Card  →  Emergency SOS & lost card
+sosStartButton: Broadcast Emergency SOS  →  Broadcast emergency SOS
+sosStopButton: Stop SOS Broadcast  →  Stop SOS broadcast
+sosTargetsTitle: SOS Recipients  →  SOS recipients
+sosSendSmsButton: Prepare / Send Emergency SMS  →  Prepare / send emergency SMS
+showToPoliceTitle: Show to Police / Security  →  Show to police / security
+meetingPointLabel: Meeting Point  →  Meeting point
+busPointLabel: Bus Point  →  Bus point
+phrasebookTitle: Arabic Phrase Cards  →  Arabic phrase cards
+hotelTemplateTitle: Mutawwif Hotel Template  →  Mutawwif hotel template
+hotelTemplatePasteLabel: Paste Group Hotel Card  →  Paste group hotel card
+hotelTemplateFillButton: Fill Fields from Text  →  Fill fields from text
+hotelTemplateApplyButton: Apply to Active Group  →  Apply to active group
+hotelTemplateShareButton: Share Hotel Template Text  →  Share hotel template text
+elderlyModeTitle: Senior Large Text Mode  →  Senior large text mode
+chatsHeaderTitle: Group & Family Chats  →  Group & family chats
+roundByRoundDuasTitle: Round-by-Round Offline Du’as  →  Round-by-Round offline Du’as
+ziyarahOpenSettingsBtn: Open Settings  →  Open settings
+ziyarahSavedPinDefaultLabel: Saved Pin ({floor})  →  Saved pin ({floor})
+ziyarahRemovePinTitle: Remove Pin?  →  Remove pin?
+pickOnMapBtn: Pick on Map  →  Pick on map
+pickOnMapTitle: Pick Location on Map  →  Pick location on map
+fineTunePinLabel: Fine-Tune Pin Position (~55 m step)  →  Fine-tune pin position (~55 m step)
+landmarksHeader: {city} Landmarks & Gates ({count})  →  {city} landmarks & gates ({count})
+usePinCoordsBtn: Use Pin ({lat}, {lng})  →  Use pin ({lat}, {lng})
+guide_qibla_prayer_heading: Live Qibla & Prayer Times  →  Live Qibla & prayer times
+guide_ziyarah_heading: Platinum Ziyarah Atlas  →  Platinum Ziyarah atlas
+everydayPinsTitle: Everyday Travel & Convoy 1-Tap Pins  →  Everyday travel & convoy 1-Tap pins
+crowdGuardLabel: Crowd Guard:  →  Crowd guard:
+groupProximityZonesTitle: Group Proximity Zones  →  Group proximity zones
+sameFloorLabel: Same Floor  →  Same floor
+rosterRollCallSentTitle: Roll-Call Sent  →  Roll-call sent
+rosterGroupTitle: {groupName} — Roster  →  {groupName} — roster
+rosterDefaultTitle: Mutawwif Roster & Roll-Call  →  Mutawwif roster & roll-call
+rosterRotateKeyBtn: Lost a phone? Make a new group key  →  Lost a phone? make a new group key
+radioDiagTitle: Radio & Signal Health  →  Radio & signal health
+radioDiagConnStatusTitle: Connection status & Test my group  →  Connection status & test my group
+openSettingsBtn: Open Settings  →  Open settings
+permissionsGuideTitle: Pocket Guard & Privacy  →  Pocket guard & privacy
+disableBatteryLimitBtn: Disable Battery Limit  →  Disable battery limit
+permBluetoothTitle: Bluetooth & Nearby Devices  →  Bluetooth & Nearby devices
+permLocationTitle: Foreground Location Only  →  Foreground location only
+permSensorsTitle: Motion & Barometer Sensors  →  Motion & barometer sensors
+permMicCameraTitle: Microphone & Camera  →  Microphone & camera
+plannedPackMapsTitle: Detailed maps: Makkah, Madinah, Mina, Arafat, Muzdalifah, Jeddah  →  Detailed maps: Makkah, Madinah, Mina, Arafat, Muzdalifah, jeddah
+tripPassOfferLifetimeTitle: Remove ads — Lifetime  →  Remove ads — lifetime
+tripPassOfferYearlyTitle: Remove ads — Yearly  →  Remove ads — yearly
+tripPassOfferMonthlyTitle: Remove ads — Monthly  →  Remove ads — monthly
+vaultOfflineTitle: Offline Document Vault  →  Offline document vault
+lfMapDefaultLabel: Lost and Found  →  Lost and found
+keepsakeShareDialogTitle: Share {journey} Personal Keepsake  →  Share {journey} personal keepsake
+viralOfflineTipTitle: Offline Share Tip  →  Offline share tip
+viralRecommendRelativesLabel: {action} to Relatives & Friends  →  {action} to relatives & friends
+hajjDay8Title: Ihram & Stay in Mina  →  Ihram & stay in Mina
+hajjDay9Title: Wuquf at Arafah → Muzdalifah Night  →  Wuquf at Arafah → Muzdalifah night
+hajjDay10Title: Jamrat al-Aqabah, Qurbani, Halq & Tawaf al-Ifadah  →  Jamrat al-Aqabah, qurbani, Halq & Tawaf al-Ifadah
+hajjDay11Title: Stone All Three Jamarat (21 Pebbles)  →  Stone all three Jamarat (21 pebbles)
+hajjDay12Title: Stone All Three Jamarat (Nafr Awwal Option)  →  Stone all three Jamarat (nafr awwal option)
+hajjDay13Title: Final Stoning & Tawaf al-Wada  →  Final stoning & Tawaf al-Wada
+mashairZoneArafatLabel: Near Plain of Arafat (Approximate area, not the official boundary)  →  Near plain of Arafat (approximate area, not the official boundary)
+mashairZoneMuzdalifahLabel: Near Muzdalifah Area (Approximate area, not the official boundary)  →  Near Muzdalifah area (approximate area, not the official boundary)
+mashairZoneMinaLabel: Near Mina Tent Area (Approximate area, not the official boundary)  →  Near Mina tent area (approximate area, not the official boundary)
+mashairZoneOutsideLabel: Outside Approximate Mashair Radii (Makkah / Transit)  →  Outside approximate mashair radii (Makkah / transit)
+pttMicRequiredTitle: Microphone Required  →  Microphone required
+nusukNotify2hTitle: Nusuk Permit in 2 hours ({type})  →  Nusuk permit in 2 hours ({type})
+nusukNotify15mTitle: Nusuk Permit in 15 minutes ({type})  →  Nusuk permit in 15 minutes ({type})
+hotelTemplateBroadcastButton: Save & Broadcast to Mesh Group  →  Save & broadcast to mesh group
+hotelTemplateNoGroupTitle: No Active Mesh Group  →  No active mesh group
+hotelTemplateSyncErrorTitle: Mesh Broadcast Incomplete  →  Mesh broadcast incomplete
+agencyDashboardTitle: Agency & Mutawwif Dashboard  →  Agency & Mutawwif dashboard
+agencyRosterCountLabel: Managed Roster  →  Managed roster
+agencyRollCallTitle: Roll-Call Completion  →  Roll-call completion
+agencyRollCallSentTitle: Roll-Call Check-In Broadcasted  →  Roll-call check-in broadcasted
+agencyRollCallErrorTitle: Roll-Call Broadcast Failed  →  Roll-call broadcast failed
+agencyFilterZoneLabel: Proximity Zone  →  Proximity zone
+agencyFilterRoleLabel: Member Role  →  Member role
+flagElderlyBtn: Flag Elderly  →  Flag elderly
+unflagElderlyBtn: Unflag Elderly  →  Unflag elderly
+umrahTimerSummaryTitle: Umrah complete. May Allah accept it!  →  Umrah complete. may Allah accept it!

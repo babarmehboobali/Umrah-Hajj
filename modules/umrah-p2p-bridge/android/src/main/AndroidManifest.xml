@@ -1,0 +1,46 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- v10.1: everything the offline mesh needs on Android 8–17 (merged into the app manifest). -->
+  <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+  <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+  <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <!-- v11.2: join the leader's offline LocalOnlyHotspot (WifiNetworkSpecifier + requestNetwork). -->
+  <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+  <uses-feature android:name="android.hardware.wifi.aware" android:required="false" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+  <!-- §99 step 3, A9 (owner-visible): resume an ARMED mesh after reboot / app update (never after a force-stop). -->
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+  <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+  <application>
+    <provider
+      android:name="com.smartpath.astrashare.AstraOfflineFileProvider"
+      android:authorities="${applicationId}.astra.offlinefiles"
+      android:exported="false"
+      android:grantUriPermissions="true">
+      <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/smartpath_offline_apk_paths" />
+    </provider>
+    <service
+      android:name="com.smartpathapps.umrahp2p.UmrahMeshForegroundService"
+      android:enabled="true"
+      android:exported="false"
+      android:foregroundServiceType="connectedDevice" />
+    <!-- 11.5.0 / 1.1.0 (review C05): headless JS restart of the mesh engine after a process kill. -->
+    <service
+      android:name="com.smartpathapps.umrahp2p.UmrahMeshHeadlessService"
+      android:enabled="true"
+      android:exported="false" />
+    <!-- §99 step 3, A9: boot / app-update resume of an armed mesh (UmrahMeshBootReceiver -> resume()). -->
+    <receiver
+      android:name="com.smartpathapps.umrahp2p.UmrahMeshBootReceiver"
+      android:enabled="true"
+      android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED" />
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+      </intent-filter>
+    </receiver>
+  </application>
+</manifest>

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "comment": "ISL fix r8: OPTIONAL external signed build attestation (smartpath-trusted-build-attestation/1, Ed25519). No builder key is pinned and an attestation is NOT required: making it mandatory would block every release until a trusted hermetic CI exists, which is an owner decision (D-ATTEST). With keys empty, any attestation supplied to rv eligible is refused (fail closed). Pinning a key or setting requireAttestation to true is a reviewed change to the release checker; the private key never enters any repository, app, build or checker checkout. EAS cloud builds are not an approved build authority.",
+  "requireAttestation": false,
+  "keys": []
+}

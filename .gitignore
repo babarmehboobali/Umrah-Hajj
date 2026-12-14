@@ -1,0 +1,65 @@
+node_modules/
+.expo/
+dist/
+web-build/
+/android/
+/ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+.DS_Store
+.env*.local
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+modules/*/build/
+modules/*/android/build/
+modules/*/android/.cxx/
+modules/*/android/.gradle/
+secrets/
+release-*/
+!/release-verifier/
+tools/platinum-preview/out/
+
+# --- Secrets and private config: never commit (public repository) ---
+# Signing keys and certificates
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.p8
+*.key
+*.der
+*.cer
+*.mobileprovision
+keystore.properties
+signing.properties
+**/release-signing*.properties
+# Environment files and local machine config (examples stay tracked)
+.env
+.env.*
+!.env.example
+local.properties
+gradle.properties.local
+# Cloud and service credentials
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+*serviceAccount*.json
+credentials*.json
+play-store-credentials*.json
+.dev.vars
+.dev.vars.*
+.wrangler/
+.secrets/
+*.secret
+*.secrets
+# Build outputs (may embed signing metadata)
+*.apk
+*.aab
+*.ipa
+*.idsig

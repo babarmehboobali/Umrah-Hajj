@@ -1,0 +1,9 @@
+  private buildChatBody(id: string, content: Record<string, unknown>, to?: number): { body: Body & { id: string }; e2e: boolean } {
+    const base: Body & { id: string } = { id, senderName: this.profile?.displayName ?? '', sentMs: Date.now() };
+    if (to === undefined) return { body: { ...base, ...content }, e2e: false };
+    const pk = useMeshLinkStore.getState().members[to]?.pk;
+    const sealed = this.profile ? directKeys.seal(JSON.stringify(content), this.profile.memberId, to, pk) : null;
+    if (sealed) return { body: { ...base, to, e2e: sealed }, e2e: true };
+    // No key from them yet: still addressed (shown only to them) and group-encrypted + signed.
+    return { body: { ...base, to, ...content }, e2e: false };
+  }

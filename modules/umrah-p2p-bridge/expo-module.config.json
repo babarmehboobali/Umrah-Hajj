@@ -1,0 +1,19 @@
+{
+  "platforms": [
+    "ios",
+    "android"
+  ],
+  "ios": {
+    "modules": [
+      "UmrahP2PBridgeModule",
+      "AstraQrModule"
+    ]
+  },
+  "android": {
+    "modules": [
+      "com.smartpathapps.umrahp2p.UmrahP2PBridgeModule",
+      "com.smartpath.astrashare.AstraOfflineInstallModule",
+      "com.smartpath.qr.AstraQrModule"
+    ]
+  }
+}

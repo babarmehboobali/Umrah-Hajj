@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "comment": "APPROVED ASSETS (ISL fix r6). A file in a strict artifact location (Android assets/** and non-image, non-XML res/ files; iOS .app assets/** and fonts; every OTA asset) is accepted only when its SHA-256 is listed here. Audio is accepted only as kind \"audio\" with a verified licence: there is none (owner decision 2026-12-08, item 1: no recitation audio ships). Adding an entry is a reviewed change to the release checker (release-verifier/README.md).",
+  "assets": [
+    {
+      "path": "assets/fonts/Amiri-Regular.ttf",
+      "sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL.txt"
+    },
+    {
+      "path": "assets/fonts/Amiri-Bold.ttf",
+      "sha256": "cfccb794268e7d573d857e6d6a67f89cf8a053e8ffd85dfa0c8ec1bb36fc4827",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL.txt"
+    },
+    {
+      "path": "assets/fonts/PlusJakartaSans_400Regular.ttf",
+      "sha256": "ca6ef907028d1d1808870967d7b7ddcf68c0f33552d15d7f0c6c7d6ae97e7571",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-PlusJakartaSans.txt"
+    },
+    {
+      "path": "assets/fonts/PlusJakartaSans_500Medium.ttf",
+      "sha256": "00ec347136c7f6d904fa8c54decba898cc2c74c17388e62fa4388433de8be226",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-PlusJakartaSans.txt"
+    },
+    {
+      "path": "assets/fonts/PlusJakartaSans_600SemiBold.ttf",
+      "sha256": "bbaa1d21ce4839070547b1cc06d5db2a56f520abe90278d971665b3f6dca6851",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-PlusJakartaSans.txt"
+    },
+    {
+      "path": "assets/fonts/PlusJakartaSans_700Bold.ttf",
+      "sha256": "71af7a0aac7db1b7e30cd389d7aabdabb44b5b5553d470ddd5aa25c0537c8108",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-PlusJakartaSans.txt"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic_400Regular.ttf",
+      "sha256": "93ac94c4b3174176d410381b86c19891086a091c3c8da940ca65d85aa6a4f8a4",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-IBMPlexSansArabic.txt"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic_500Medium.ttf",
+      "sha256": "b60e43e9a2f454f3ef705bb29bb751a9eb915de14898dc0513a2d80d0d3e54f0",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-IBMPlexSansArabic.txt"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic_600SemiBold.ttf",
+      "sha256": "a45026a12d679d08bc1c28ca454aeb6aede0548e34addcc8a1141a6ef74dcbe4",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-IBMPlexSansArabic.txt"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic_700Bold.ttf",
+      "sha256": "44f73c1db689f2aac357cae39ef439d0705bd700b7d02e8d3f0079cda5a95e5f",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-IBMPlexSansArabic.txt"
+    },
+    {
+      "path": "assets/fonts/JetBrainsMono_500Medium.ttf",
+      "sha256": "23d57b8a635d023c3717a9c7ac1721199d0f8c6fe4b06d4d5ba3af2170fcbaa2",
+      "kind": "font",
+      "licence": "SIL OFL 1.1 (OPEN_SOURCE_NOTICES.md), assets/fonts/OFL-JetBrainsMono.txt"
+    },
+    {
+      "path": "assets/maps/makkah_haram_z15.pmtiles",
+      "sha256": "e1e11baa809ce80f4d30277d95eeb18ea90f5a7a8e8c552b3359f2e56d48cacc",
+      "kind": "map",
+      "licence": "OpenStreetMap ODbL 1.0 produced work; Protomaps BSD-3-Clause tooling (OPEN_SOURCE_NOTICES.md)"
+    },
+    {
+      "path": "assets/maps/madinah_nabawi_z15.pmtiles",
+      "sha256": "e617efc4dde39a6730a956c1f43995a777ea6f7c5eea9fd567a5174f47f09d64",
+      "kind": "map",
+      "licence": "OpenStreetMap ODbL 1.0 produced work; Protomaps BSD-3-Clause tooling (OPEN_SOURCE_NOTICES.md)"
+    },
+    {
+      "path": "assets/intro/intro-makkah.webp",
+      "sha256": "f19509a2e775627dc3a51f2f7f4d53b0e9acbaa53236f5dcaee00936f5fa28af",
+      "kind": "image",
+      "licence": "CC BY 2.0, omar_chatriwala (CREDITS.md)"
+    },
+    {
+      "path": "assets/intro/intro-madinah.webp",
+      "sha256": "d3d760bcc4a7ee1a938938374a3953382ccb516d32177b51e13067662976713a",
+      "kind": "image",
+      "licence": "CC0 1.0 (CREDITS.md)"
+    },
+    {
+      "path": "assets/brand/smartpath-mark-green.png",
+      "sha256": "dc57d0cb98ad6f9e59a07a4be0d40474df85c273b460f6ab81b4ca384cb06cf1",
+      "kind": "image",
+      "licence": "SmartPath Apps own artwork (assets/brand-src/README.md)"
+    },
+    {
+      "path": "assets/brand/smartpath-mark-sand.png",
+      "sha256": "36688cc653b838db9099eea050d74e9157c90c65b878b508b506ac0e790b20cc",
+      "kind": "image",
+      "licence": "SmartPath Apps own artwork (assets/brand-src/README.md)"
+    },
+    {
+      "path": "assets/icon.png",
+      "sha256": "a52d7fc9b6fa7797c0942bc360dcaf618091de0991cef5b3bec6ae30c62f1a17",
+      "kind": "image",
+      "licence": "SmartPath Apps own artwork (assets/brand-src/README.md)"
+    },
+    {
+      "path": "assets/adaptive-icon.png",
+      "sha256": "955c7b2b3d308fd65df62363bc348204183a74794bde362ad04aeb954063f696",
+      "kind": "image",
+      "licence": "SmartPath Apps own artwork (assets/brand-src/README.md)"
+    },
+    {
+      "path": "assets/adaptive-icon-background.png",
+      "sha256": "e49f9fb57e1122068da09f3e91d1ab423d79cd8da6972993f4af89df85d2d0c7",
+      "kind": "image",
+      "licence": "SmartPath Apps own artwork (assets/brand-src/README.md)"
+    },
+    {
+      "path": "assets/adaptive-icon-monochrome.png",
+      "sha256": "820822ef6f39559273ebd323e9d553d8f7d33d0c41168470de62e78f54393e11",
+      "kind": "image",
+      "licence": "SmartPath Apps own artwork (assets/brand-src/README.md)"
+    },
+    {
+      "path": "assets/splash-icon.png",
+      "sha256": "33c9d53b06f657da9f578d551a019c9e4a42e698a3d1b6b273b74d46598a5fa1",
+      "kind": "image",
+      "licence": "SmartPath Apps own artwork (assets/brand-src/README.md)"
+    },
+    {
+      "path": "assets/splash-icon-dark.png",
+      "sha256": "33c9d53b06f657da9f578d551a019c9e4a42e698a3d1b6b273b74d46598a5fa1",
+      "kind": "image",
+      "licence": "SmartPath Apps own artwork (assets/brand-src/README.md)"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/AntDesign.ttf",
+      "sha256": "08a9d5b513cf947e22ede81e9a843bd8d7763a63444cd21484bfde7662cc6543",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Entypo.ttf",
+      "sha256": "16f92298587bab2b469bc13c0dfc6d5d171bca10bad0c9053ad16bc023bf717d",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/EvilIcons.ttf",
+      "sha256": "a5caeb4d395c5e32f1d5a30acb382aebc664f1badfd149319907f2215e4e3e26",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Feather.ttf",
+      "sha256": "02b88ead91ade5710d7ca18edb43a6965a71d93732c06f290cc07a6dd249e987",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome.ttf",
+      "sha256": "aa58f33f239a0fb02f5c7a6c45c043d7a9ac9a093335806694ecd6d4edc0d6a8",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome5_Brands.ttf",
+      "sha256": "06f4d00923ea24697df5df0b92984175991d8bd25776a02d531bb401e393ec42",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome5_Regular.ttf",
+      "sha256": "c651b8a67d3193206f622c3c3b0fbca4a2f2727108c4212b52c1e2a2e84c9b31",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome5_Solid.ttf",
+      "sha256": "3d06af1f31cd83ace7a265a014b8fb5dee15770ecac8f7a55555190e627e03c2",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome6_Brands.ttf",
+      "sha256": "bc844b5b02d3f3adabb514de4e0c0208252d3123413bd03f6287fa446acee859",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome6_Regular.ttf",
+      "sha256": "64f9fb623681f112261e9a2f97826782439f3925dea8f44a57d1e4db95ba6cfd",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/FontAwesome6_Solid.ttf",
+      "sha256": "31f099c13f6e4ba05f1b471bf170cb5493249474222917372de3ca5cf29e6a1a",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Fontisto.ttf",
+      "sha256": "94dab9f1d5b13ea0769d124a2da0d02433f3b99d6dea5a07c0446a77158100c0",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Foundation.ttf",
+      "sha256": "7e1dd03dd4ce90b658052554cd7459df16716717389a552fa4c6d56a5f8933e6",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Ionicons.ttf",
+      "sha256": "fa2ab7d2557819b2bfe5009e46844efa7170cf177be7735d43aa2ac1295f1d54",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf",
+      "sha256": "61e8aba5a4e981fe22cf7c8e8bcdbea00476e75c62c37f01bf7ee33361d68428",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/MaterialIcons.ttf",
+      "sha256": "ef149f08bdd2ff09a4e2c8573476b7b0f3fbb15b623954ade59899e7175bedda",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Octicons.ttf",
+      "sha256": "9bc4d9f5e994e774bdc3ef9a9a87da749af5f50b861473ef7d1cc3d6f8229267",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/SimpleLineIcons.ttf",
+      "sha256": "3f501ddb05c70829bbb51cfe9ca9fff57f39e060457c257b3ccf25df767f0870",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "node_modules/@expo/vector-icons/build/vendor/react-native-vector-icons/Fonts/Zocial.ttf",
+      "sha256": "dd8ee403bbcbf5e58b77dca4ac03ebafa13a284a3d87d8ea9ca490435a86fa48",
+      "kind": "font",
+      "licence": "MIT / OFL per icon set (@expo/vector-icons, package-lock.json pinned)",
+      "source": "npm @expo/vector-icons"
+    },
+    {
+      "path": "(android) assets/mlkit_barcode_models/barcode_ssd_mobilenet_v1_dmp25_quant.tflite",
+      "sha256": "6c7b209f4256ca4521d86f83d00904ada1a6a443010698463b750d757fae15a4",
+      "kind": "model",
+      "licence": "Google ML Kit terms (Gradle dependency of expo-camera barcode scanning)",
+      "source": "Maven com.google.mlkit:barcode-scanning"
+    },
+    {
+      "path": "(android) assets/mlkit_barcode_models/oned_auto_regressor_mobile.tflite",
+      "sha256": "8e07cd3b38da1ded3c07d6c81d06990cbdfa284c214557b94e106372e0497442",
+      "kind": "model",
+      "licence": "Google ML Kit terms (Gradle dependency of expo-camera barcode scanning)",
+      "source": "Maven com.google.mlkit:barcode-scanning"
+    },
+    {
+      "path": "(android) assets/mlkit_barcode_models/oned_feature_extractor_mobile.tflite",
+      "sha256": "981c89dcca6aac10c7ff7304933747f6936292b6395d02ee944e6fbc73b3c92b",
+      "kind": "model",
+      "licence": "Google ML Kit terms (Gradle dependency of expo-camera barcode scanning)",
+      "source": "Maven com.google.mlkit:barcode-scanning"
+    },
+    {
+      "path": "(android) res raw: Play Billing library metadata (46 bytes)",
+      "sha256": "8135d178afcd75ea43ac483f808503d5c1f8684e430c0348f747778ce7649ca7",
+      "kind": "metadata",
+      "licence": "Android SDK licence (Play Billing Library via react-native-iap)",
+      "source": "Maven com.android.billingclient:billing"
+    },
+    {
+      "path": "(android) res raw: Play Billing library metadata (binarypb, 56 bytes)",
+      "sha256": "49e31804de6a48859bf2cc1658173ef3d6affb885b939c542e991586096b1cad",
+      "kind": "metadata",
+      "licence": "Android SDK licence (Play Billing Library via react-native-iap)",
+      "source": "Maven com.android.billingclient:billing"
+    }
+  ]
+}

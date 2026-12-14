@@ -1,0 +1,46 @@
+// Apply only to the QA application module; ordinary Android generation stays unchanged.
+gradle.beforeProject { project ->
+    if (project.path != ':app') return
+    project.pluginManager.withPlugin('com.android.application') {
+        def spinQaOrigin = System.getenv('EXPO_PUBLIC_SMARTPATH_SPIN_QA_ORIGIN') ?: ''
+        if (spinQaOrigin) {
+            def spinQaRealm = System.getenv('EXPO_PUBLIC_SMARTPATH_SPIN_QA_REALM') ?: ''
+            def spinQaCaPath = System.getenv('SMARTPATH_SPIN_QA_CA') ?: ''
+            def port = spinQaOrigin.replaceFirst(/^https:\/\/127\.0\.0\.1:/, '')
+            if (!(spinQaOrigin ==~ /https:\/\/127\.0\.0\.1:[1-9][0-9]{0,4}/) || port.toInteger() > 65535 ||
+                !(spinQaRealm ==~ /[0-9a-f]{64}/) || !spinQaCaPath ||
+                System.getenv('EXPO_PUBLIC_SMARTPATH_TECHNICAL_REPORTS') != '1' ||
+                System.getenv('EXPO_PUBLIC_SMARTPATH_BRIDGE') == 'device-qa' ||
+                project.hasProperty('UMRAH_UPLOAD_STORE_FILE') || project.hasProperty('ROAM_UPLOAD_STORE_FILE')) {
+                throw new GradleException('Invalid isolated SPIN QA build configuration')
+            }
+            def spinCa = project.file(spinQaCaPath)
+            def caText = spinCa.getText('US-ASCII')
+            def caDigest = java.security.MessageDigest.getInstance('SHA-256').digest(spinCa.bytes).encodeHex().toString()
+            if (caDigest != spinQaRealm || !(caText.trim() ==~ /(?s)-----BEGIN CERTIFICATE-----[A-Za-z0-9+\/=\s]+-----END CERTIFICATE-----/)) {
+                throw new GradleException('SPIN QA certificate must match the public QA realm')
+            }
+            def spinQaDir = project.layout.buildDirectory.dir('generated/spin-report-qa').get().asFile
+            def spinNetwork = new File(spinQaDir, 'res/xml/smartpath_spin_qa_network.xml')
+            spinNetwork.parentFile.mkdirs()
+            spinNetwork.text = '''<network-security-config>
+            <base-config cleartextTrafficPermitted="false" />
+            <domain-config cleartextTrafficPermitted="false">
+                <domain includeSubdomains="false">127.0.0.1</domain>
+                <trust-anchors><certificates src="@raw/smartpath_spin_qa_ca" /></trust-anchors>
+            </domain-config>
+        </network-security-config>
+        '''
+            def spinRaw = new File(spinQaDir, 'res/raw/smartpath_spin_qa_ca.crt')
+            spinRaw.parentFile.mkdirs()
+            spinRaw.bytes = spinCa.bytes
+            def spinManifest = new File(spinQaDir, 'AndroidManifest.xml')
+            spinManifest.text = '''<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+            <application android:networkSecurityConfig="@xml/smartpath_spin_qa_network" />
+        </manifest>
+        '''
+            project.extensions.getByName('android').sourceSets.getByName('release').manifest.srcFile(spinManifest)
+            project.extensions.getByName('android').sourceSets.getByName('release').res.srcDirs(new File(spinQaDir, 'res'))
+        }
+    }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "umrah-mesh-bridge",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "TIER": "free",
+    // Request authentication (src/auth.js). "device" = per-device dk1 signatures only (no shared secret);
+    // "device,hmac" = dk1 plus the legacy APP_HMAC_KEY during migration; "hmac" = legacy only. Empty = "hmac" (today's
+    // behaviour; a deploy of this file changes nothing). Which mode production uses, and when, is an owner decision.
+    "AUTH_MODES": "",
+    // Comma list of host[:port] a dk1 signature may name (e.g. "umrah-mesh-bridge.smartpathapps.workers.dev").
+    // Empty = any host routed to this Worker.
+    "BRIDGE_HOSTS": "",
+    // Networks the app may show as live. Add a name ONLY after its secret is set and a real round-trip passed.
+    // Relay audit L2: no round-trip log exists for "matrix" in any repo; it is an unverified claim. The app's /v1/links
+    // client is held with the bridge (H1), so nothing calls it today. Re-verify with a stored log before lifting the hold.
+    "LINKS_ENABLED": "matrix",
+    "MATRIX_HOMESERVER": "https://matrix-client.matrix.org",
+    "MATRIX_BOT_USER": "@hajj-umrah-offline-bridge:matrix.org",
+    "LINK_MIRRORS": "{\"public\":{\"matrix\":{\"roomId\":\"!QwW7M36xtMkbvT7xqe1PoSnkRSdRWFQKENgAk22MbNI\"}}}"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "ROOMS",
+        "class_name": "MeshRoom"
+      },
+      {
+        "name": "LINK_INBOX",
+        "class_name": "LinkInbox"
+      }
+    ]
+  },
+  // Linked networks: cron polls Matrix/Briar (no-op until their secrets exist). Delta Chat needs Email Routing on a
+  // subdomain first (DNS change, owner approval) — then add: "send_email": [{ "name": "LINK_EMAIL" }]
+  "triggers": { "crons": ["* * * * *"] },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "MeshRoom"
+      ]
+    },
+    {
+      "tag": "v2",
+      "new_sqlite_classes": [
+        "LinkInbox"
+      ]
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "RL_INSTALL",
+      "namespace_id": "41447",
+      "simple": {
+        "limit": 120,
+        "period": 60
+      }
+    },
+    {
+      "name": "RL_IP",
+      "namespace_id": "41448",
+      "simple": {
+        "limit": 600,
+        "period": 60
+      }
+    }
+    ,{
+      "name": "RL_LINK",
+      "namespace_id": "41449",
+      "simple": {
+        "limit": 6,
+        "period": 60
+      }
+    }
+  ]
+  // Secrets (never committed): APP_HMAC_KEY; later MATRIX_ACCESS_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_WEBHOOK_SECRET.
+  // Set secret via: wrangler secret put APP_HMAC_KEY
+}

@@ -1,0 +1,68 @@
+#!/bin/bash -p
+# SmartPath Hajj/Umrah: the ONLY way to run the independent release verifier (ISL fix r6; eligible hardened in r8). See README.md here.
+#
+#   release-verifier/rv make-source --repo <git repo> --commit <full sha> --out <new dir>
+#   release-verifier/rv verify      --repo <git repo> --commit <full sha> --source-tree <dir> --artifact <path> [--record <file>]
+#   release-verifier/rv eligible    --repo <git repo> --artifact <path> --source-tree <dir> --expect-commit <full sha> [--record <file>] [--attestation <file>]
+#   release-verifier/rv print-lock  --repo <git repo> --commit <full sha>
+#   Optional first argument: --node=<absolute path to node> (default: the first of the fixed locations below).
+#
+# Why a wrapper: the verifier must not be reachable by the app's configuration. `bash -p` ignores BASH_ENV, ENV and
+# exported shell functions; the script then re-executes itself and node with `env -i` (NO inherited variables:
+# NODE_OPTIONS, NODE_PATH, PATH shims, npm_config_*, EAS profile env), PATH=/usr/bin:/bin and node by ABSOLUTE path
+# (never looked up on PATH, never inside the repository, the release source tree or a node_modules directory). It is
+# never run through npm, npx, an EAS hook or the app's build scripts; it refuses to start when it sees that it was.
+set -euo pipefail
+
+if [[ "${RV_SANITIZED:-}" != 1 ]]; then
+  # Refuse to run from inside npm / npx / yarn / an EAS build hook: those are the app's configuration surface.
+  for v in npm_lifecycle_event npm_execpath npm_config_user_agent npm_package_name EAS_BUILD EAS_BUILD_PROFILE EAS_BUILD_PLATFORM YARN_WRAP_OUTPUT; do
+    if [[ -n "${!v:-}" ]]; then
+      echo "RELEASE_VERIFY_ERROR: started from npm/EAS ($v is set); run release-verifier/rv directly from a trusted shell" >&2
+      exit 2
+    fi
+  done
+  self="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)/$(basename "${BASH_SOURCE[0]}")"
+  exec /usr/bin/env -i RV_SANITIZED=1 PATH=/usr/bin:/bin HOME=/var/empty LC_ALL=C TMPDIR="${TMPDIR:-/tmp}" /bin/bash -p "$self" "$@"
+fi
+
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
+node=""
+if [[ "${1:-}" == --node=* ]]; then
+  node="${1#--node=}"
+  shift
+fi
+if [[ -z "$node" ]]; then
+  for c in /opt/homebrew/bin/node /usr/local/bin/node /usr/bin/node; do
+    if [[ -x "$c" ]]; then node="$c"; break; fi
+  done
+fi
+[[ -n "$node" && "$node" == /* && -x "$node" ]] || { echo "RELEASE_VERIFY_ERROR: no node at an absolute trusted path (use --node=/abs/path/node)" >&2; exit 2; }
+real="$(cd "$(dirname "$node")" && pwd -P)/$(basename "$node")"
+while [[ -L "$real" ]]; do
+  t="$(readlink "$real")"
+  [[ "$t" == /* ]] || t="$(dirname "$real")/$t"
+  real="$(cd "$(dirname "$t")" && pwd -P)/$(basename "$t")"
+done
+case "$real" in
+  */node_modules/*) echo "RELEASE_VERIFY_ERROR: node $real is inside a node_modules directory" >&2; exit 2 ;;
+esac
+repo_root="$(cd "$here/.." && pwd -P)"
+case "$real" in
+  "$repo_root"/*) echo "RELEASE_VERIFY_ERROR: node $real is inside the repository" >&2; exit 2 ;;
+esac
+# Arguments that name a directory (repo, source tree): node must not be inside them either.
+prev=""
+for a in "$@"; do
+  v=""
+  case "$a" in
+    --repo=*|--source-tree=*|--out=*) v="${a#*=}" ;;
+    *) if [[ "$prev" == --repo || "$prev" == --source-tree || "$prev" == --out ]]; then v="$a"; fi ;;
+  esac
+  if [[ -n "$v" && -d "$v" ]]; then
+    d="$(cd "$v" && pwd -P)"
+    case "$real" in "$d"/*) echo "RELEASE_VERIFY_ERROR: node $real is inside $d" >&2; exit 2 ;; esac
+  fi
+  prev="$a"
+done
+exec /usr/bin/env -i RV_SANITIZED=1 PATH=/usr/bin:/bin HOME=/var/empty LC_ALL=C TMPDIR="${TMPDIR:-/tmp}" "$real" --no-warnings "$here/verify.js" "$@"

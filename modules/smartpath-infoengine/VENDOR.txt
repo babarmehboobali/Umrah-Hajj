@@ -1,0 +1,30 @@
+SmartPath Information Delivery Engine, vendored from SmartPath-Unified-Communication-SDK
+sdk_commit=1675c5f737951a94ed564ee3a3307e442a67b2a2
+codec_configuration=zlib_zstd
+39fa10445533159ce67d7dce7ca4fecd56826f5126dbc322c93498551edf9ce1  ./android/build.gradle
+eb7d67b81e802a454b1415dead8fe31345c45227eb0f3e2c4ea1ba8124735d80  ./android/consumer-rules.pro
+571f2735faf5e857752ee057ac8ef63425576a721616c60b86ee5d4c0a2d682f  ./android/src/main/AndroidManifest.xml
+8244dac4ae67121035bfb568978bb084dd2b7dcd99b32b7b0e53e6a0050758be  ./android/src/main/java/com/smartpathapps/sdk/infoengine/InformationEngine.kt
+355eef3a0f8350f70cf90f52383e2c230b56fe3ce201d7c19c1567b08a45bf81  ./android/src/main/java/com/smartpathapps/sdk/infoengine/rn/InfoEngineBridgeCore.kt
+fd8fb655b13cec5648670c7d70599364bb806328d3059b810f9a77573ee5b115  ./android/src/main/java/com/smartpathapps/sdk/infoengine/rn/SmartPathInfoEngineModule.kt
+ceada565f2edfb8cf8ab9047b195ee885b3f6d2e74c50a697c20f339042ffe14  ./android/src/main/jniLibs/arm64-v8a/libinfoengine.so
+28ee64359eb2eaf92eb8206183cd93c4b0aa575f524053b77e4faf27a599f928  ./android/src/main/jniLibs/x86_64/libinfoengine.so
+5c94ef2101e1846e3c7ae15e75f935e953227d2401b67c013744e0a75df0e0e9  ./expo-module.config.json
+6465025bfcbddc58adc80776e4c7b9e096cbfffed2227f7fa07e160cb250c133  ./index.ts
+c3729e38d8a89c358851b791bf11720ddab8496e135596b312a7a3e0f0d64cb2  ./licenses/Unishox2-LICENSE
+7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8  ./licenses/Zstandard-LICENSE
+b571718901f98aa10f1678304a570c87950fe4a48b8e9c7af0f72079d6d78177  ./src/engine.ts
+0348082c3ce195e0970fbcae3f155ec71753b2afbbeeb634378bf2bc56d1e4df  ./src/group/bytes.ts
+b085cb626f1bae4b9c674b43d36462455a65afcbafe35c5fe1011da28e167446  ./src/group/caps.ts
+fa695b9931259b69b4493280e9650237c2b40e216bb83b314e90576033911106  ./src/group/constants.ts
+2f1ecc01e376ae8984a4b954218bfe704673f86835466cacb848a0c492b5d45f  ./src/group/crypto.ts
+bb023967b060454ebecaedb0c2f9c4f4fdc245dce4df94fda8687114ab565942  ./src/group/field.ts
+8efc5af2226132cb673fefde8a4a1512f2c5aa183aae27df1835ef6c8a6d4433  ./src/group/groupText.ts
+14eb0001ccd1d2b1b6a849c7181887070c16c5206900b7997762990eb2c1bf2f  ./src/group/index.ts
+c117f2947f795f0a349b01303c36cfccd466166d332f602a312d2ae1e89fa315  ./src/group/keys.ts
+fddbda8b924f32775f52eca41278efb1be7c4488332867a5358fc9d460cdaade  ./src/group/loopback.ts
+0855e8e17e83b40e1056a2cd7ce64b25625b8d424443742e7873b2285cb825de  ./src/group/mx1.ts
+89fd532b74b009fa31fe45eb1724549b6f15b0faf1b86f10f0ed5ac233048347  ./src/group/replay.ts
+dc40c25748efc2213ea08e2fad8ed3d6cff67aeb672657f1abb250f7aaee34ae  ./src/group/sid.ts
+7af8592ca4b06e792667793a036a04fcad5c955700768d877c5b1ab5146131e4  ./src/group/transport.ts
+17fdfafd8791717a7d22299d8e5d3c9afcb19573acaf81fd9348ccff79331086  ./src/infoengine.d.ts

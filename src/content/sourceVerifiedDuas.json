@@ -1,0 +1,879 @@
+{
+  "schema": "hajj-source-verified-core13-policy-v1",
+  "ownerDecision": "2026-12-13-source-verified-core-duas",
+  "verifiedBy": "OpenAI ChatGPT research",
+  "verifiedOn": "2026-12-13",
+  "humanScholarlyReview": false,
+  "scope": "The existing 13 IDs only; Arabic+transliteration, direct English meaning, direct Urdu meaning. No fiqh, practical ritual instructions, audio or other languages are accepted by this pack.",
+  "items": {
+    "tawaf-yemeni": {
+      "title": {
+        "en": "Good in this world and the Hereafter",
+        "ur": "دنیا اور آخرت کی بھلائی",
+        "ar": "خير الدنيا والآخرة"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 2:201 (excerpt); Abu Dawud 1892 (context)",
+        "ur": "قرآن 2:201 (اقتباس)؛ سنن ابی داؤد 1892 (سیاق)",
+        "ar": "القرآن 2:201 (مقتطف)؛ أبو داود 1892 (السياق)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 2:201",
+          "url": "https://quran.com/2/201",
+          "role": "arabic_wording"
+        },
+        {
+          "citation": "Sunan Abi Dawud 1892",
+          "url": "https://sunnah.com/abudawud:1892",
+          "role": "ritual_context"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "maqam-ibrahim-ayah": {
+      "title": {
+        "en": "Maqam Ibrahim — Qur’an excerpt",
+        "ur": "مقامِ ابراہیم — قرآنی اقتباس",
+        "ar": "مقام إبراهيم — مقتطف قرآني"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 2:125 (excerpt); Muslim 1218a (context)",
+        "ur": "قرآن 2:125 (اقتباس)؛ صحیح مسلم 1218a (سیاق)",
+        "ar": "القرآن 2:125 (مقتطف)؛ مسلم 1218a (السياق)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 2:125",
+          "url": "https://quran.com/2/125",
+          "role": "arabic_wording"
+        },
+        {
+          "citation": "Sahih Muslim 1218a",
+          "url": "https://sunnah.com/muslim:1218a",
+          "role": "ritual_context"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "sai-safa": {
+      "title": {
+        "en": "Safa and Marwah — Qur’an excerpt",
+        "ur": "صفا اور مروہ — قرآنی اقتباس",
+        "ar": "الصفا والمروة — مقتطف قرآني"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 2:158 (excerpt); Muslim 1218a (context)",
+        "ur": "قرآن 2:158 (اقتباس)؛ صحیح مسلم 1218a (سیاق)",
+        "ar": "القرآن 2:158 (مقتطف)؛ مسلم 1218a (السياق)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 2:158",
+          "url": "https://quran.com/2/158",
+          "role": "arabic_wording"
+        },
+        {
+          "citation": "Sahih Muslim 1218a",
+          "url": "https://sunnah.com/muslim:1218a",
+          "role": "ritual_context"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "talbiyah": {
+      "title": {
+        "en": "Talbiyah",
+        "ur": "تلبیہ",
+        "ar": "التلبية"
+      },
+      "sourceLabel": {
+        "en": "Sahih al-Bukhari 1549",
+        "ur": "صحیح بخاری 1549",
+        "ar": "صحيح البخاري 1549"
+      },
+      "textRelation": "hadith_quotation",
+      "sourceRefs": [
+        {
+          "citation": "Sahih al-Bukhari 1549",
+          "url": "https://sunnah.com/bukhari:1549",
+          "role": "arabic_wording"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "kaaba-accept": {
+      "title": {
+        "en": "Prayer for acceptance",
+        "ur": "قبولیت کی دعا",
+        "ar": "دعاء القبول"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 2:127 (excerpt)",
+        "ur": "قرآن 2:127 (اقتباس)",
+        "ar": "القرآن 2:127 (مقتطف)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 2:127",
+          "url": "https://quran.com/2/127",
+          "role": "arabic_wording"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "muzdalifah-dhikr": {
+      "title": {
+        "en": "Remembering Allah at al-Mash’ar al-Haram",
+        "ur": "مشعرِ حرام کے پاس اللہ کا ذکر",
+        "ar": "ذكر الله عند المشعر الحرام"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 2:198 (excerpt); Muslim 1218a (context)",
+        "ur": "قرآن 2:198 (اقتباس)؛ صحیح مسلم 1218a (سیاق)",
+        "ar": "القرآن 2:198 (مقتطف)؛ مسلم 1218a (السياق)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 2:198",
+          "url": "https://quran.com/2/198",
+          "role": "arabic_wording"
+        },
+        {
+          "citation": "Sahih Muslim 1218a",
+          "url": "https://sunnah.com/muslim:1218a",
+          "role": "ritual_context"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "jamarat-takbir": {
+      "title": {
+        "en": "Takbir at the Jamarat",
+        "ur": "جمرات پر تکبیر",
+        "ar": "التكبير عند الجمرات"
+      },
+      "sourceLabel": {
+        "en": "Sahih al-Bukhari 1751 (takbir practice)",
+        "ur": "صحیح بخاری 1751 (تکبیر کا عمل)",
+        "ar": "صحيح البخاري 1751 (فعل التكبير)"
+      },
+      "textRelation": "standard_formula_for_reported_takbir_action",
+      "sourceRefs": [
+        {
+          "citation": "Sahih al-Bukhari 1751",
+          "url": "https://sunnah.com/bukhari:1751",
+          "role": "reported_takbir_action"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "sacrifice": {
+      "title": {
+        "en": "Naming Allah and saying takbir at sacrifice",
+        "ur": "قربانی کے وقت اللہ کا نام اور تکبیر",
+        "ar": "التسمية والتكبير عند الذبح"
+      },
+      "sourceLabel": {
+        "en": "Abu Dawud 2810 (excerpt); Muslim 1966a (practice)",
+        "ur": "سنن ابی داؤد 2810 (اقتباس)؛ صحیح مسلم 1966a (عمل)",
+        "ar": "أبو داود 2810 (مقتطف)؛ مسلم 1966a (الفعل)"
+      },
+      "textRelation": "hadith_quotation_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Sunan Abi Dawud 2810",
+          "url": "https://sunnah.com/abudawud:2810",
+          "role": "arabic_wording"
+        },
+        {
+          "citation": "Sahih Muslim 1966a",
+          "url": "https://sunnah.com/muslim:1966a",
+          "role": "reported_tasmiya_and_takbir_action"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "travel": {
+      "title": {
+        "en": "Remembrance when travelling",
+        "ur": "سفر کا ذکر",
+        "ar": "ذكر السفر"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 43:13–14 (excerpt); Muslim 1342 (context)",
+        "ur": "قرآن 43:13–14 (اقتباس)؛ صحیح مسلم 1342 (سیاق)",
+        "ar": "القرآن 43:13–14 (مقتطف)؛ مسلم 1342 (السياق)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 43:13-14",
+          "url": "https://quran.com/43/13-14",
+          "role": "arabic_wording"
+        },
+        {
+          "citation": "Sahih Muslim 1342",
+          "url": "https://sunnah.com/muslim:1342",
+          "role": "travel_context"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "hasbunallah": {
+      "title": {
+        "en": "Trust in Allah",
+        "ur": "اللہ پر بھروسا",
+        "ar": "التوكل على الله"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 3:173 (excerpt)",
+        "ur": "قرآن 3:173 (اقتباس)",
+        "ar": "القرآن 3:173 (مقتطف)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 3:173",
+          "url": "https://quran.com/3/173",
+          "role": "arabic_wording"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "yunus": {
+      "title": {
+        "en": "The prayer of Yunus",
+        "ur": "یونس علیہ السلام کی دعا",
+        "ar": "دعاء يونس"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 21:87 (excerpt)",
+        "ur": "قرآن 21:87 (اقتباس)",
+        "ar": "القرآن 21:87 (مقتطف)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 21:87",
+          "url": "https://quran.com/21/87",
+          "role": "arabic_wording"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "steadfast-heart": {
+      "title": {
+        "en": "Prayer for steadfast hearts",
+        "ur": "دلوں کی ثابت قدمی کی دعا",
+        "ar": "دعاء ثبات القلوب"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 3:8",
+        "ur": "قرآن 3:8",
+        "ar": "القرآن 3:8"
+      },
+      "textRelation": "quran_full_verse",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 3:8",
+          "url": "https://quran.com/3/8",
+          "role": "arabic_wording"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    },
+    "parents": {
+      "title": {
+        "en": "Prayer for parents",
+        "ur": "والدین کے لیے دعا",
+        "ar": "الدعاء للوالدين"
+      },
+      "sourceLabel": {
+        "en": "Qur’an 17:24 (excerpt)",
+        "ur": "قرآن 17:24 (اقتباس)",
+        "ar": "القرآن 17:24 (مقتطف)"
+      },
+      "textRelation": "quran_excerpt",
+      "sourceRefs": [
+        {
+          "citation": "Qur’an 17:24",
+          "url": "https://quran.com/17/24",
+          "role": "arabic_wording"
+        }
+      ],
+      "meaningProvenance": "AI-assisted review of the user-provided English/Urdu rendering against the cited Arabic; explicit deltas recorded. No external modern translation copied."
+    }
+  },
+  "acceptances": [
+    {
+      "itemId": "dua-arabic:tawaf-yemeni",
+      "locale": "ar",
+      "textSha256": "efe4ea7e51665d2be6c4a7e5cadb1d4b07c6dc6a7b6b727e9308fab5ecff6952",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/201",
+        "https://sunnah.com/abudawud:1892"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:tawaf-yemeni:en",
+      "locale": "en",
+      "textSha256": "a138f9e2e237b15eaa95a926e479a1586d6943588d7d6f4a2b431e1102d7444d",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/201",
+        "https://sunnah.com/abudawud:1892"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:tawaf-yemeni:ur",
+      "locale": "ur",
+      "textSha256": "551d2c925e7be93e84e3b2756b2a345e8bcd4595141b0af1b197d0509e304a95",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/201",
+        "https://sunnah.com/abudawud:1892"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:maqam-ibrahim-ayah",
+      "locale": "ar",
+      "textSha256": "5c036489228cd65d342eb4d1ab649e15b2c4a23b989e9afea879bc7500f04042",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/125",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:maqam-ibrahim-ayah:en",
+      "locale": "en",
+      "textSha256": "9d14f46ea6718c5e1b1821f12f8de05e99dbe77d816bf65e9e65525576d16f67",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/125",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:maqam-ibrahim-ayah:ur",
+      "locale": "ur",
+      "textSha256": "575b93727f206c91acb6522b7229fa919864b3454e21e25de3619f50d32b0877",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/125",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:sai-safa",
+      "locale": "ar",
+      "textSha256": "da122614bbc0209f1f16249c4cf442d08ab7dddd426e15574d66f44a0ad5f7e3",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/158",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:sai-safa:en",
+      "locale": "en",
+      "textSha256": "cc7ae4dc2c37771fe9d1f3854e0128cbc92a3aa2e9e5f037bf8329c8573dc050",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/158",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:sai-safa:ur",
+      "locale": "ur",
+      "textSha256": "66d195e48ae2e77722e12953433fd97b9fe631d31b3ef95bcd4ad199f2f52f2b",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/158",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:talbiyah",
+      "locale": "ar",
+      "textSha256": "aac9bc455081e2463ec16eb440e86dd57a7bf3e3544ccffb5f3747309731e2b4",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/bukhari:1549"
+      ],
+      "textRelation": "hadith_quotation"
+    },
+    {
+      "itemId": "dua-meaning:talbiyah:en",
+      "locale": "en",
+      "textSha256": "2a94982815abea1b53c2293e68f765f4c0fa267f1a9bde1f76cdfe83db53fda5",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/bukhari:1549"
+      ],
+      "textRelation": "hadith_quotation"
+    },
+    {
+      "itemId": "dua-meaning:talbiyah:ur",
+      "locale": "ur",
+      "textSha256": "3e9ca68a63a8464db8fbf6ee4769c4d6fb6209d63f13730a9bff6468dc3024e9",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/bukhari:1549"
+      ],
+      "textRelation": "hadith_quotation"
+    },
+    {
+      "itemId": "dua-arabic:kaaba-accept",
+      "locale": "ar",
+      "textSha256": "2ec6515e14931e9047d67db248089637c0bfe9e5066843dbbbe0b70f2be6f3bc",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/127"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:kaaba-accept:en",
+      "locale": "en",
+      "textSha256": "5713e2679cef6af0896ae17a5557153a06e353dd1094c95a01dc37d6e6b2c4a9",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/127"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:kaaba-accept:ur",
+      "locale": "ur",
+      "textSha256": "0ce4e35a4baa78d3e412b37634b5f6fac09d12e6d261bcddc351165f69039372",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/127"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:muzdalifah-dhikr",
+      "locale": "ar",
+      "textSha256": "8ddff1c65c1ad9146d40351fe927fc18671a55702dd6c85c88d4ab19a225d9b8",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/198",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:muzdalifah-dhikr:en",
+      "locale": "en",
+      "textSha256": "8f9404cc5e4113198169a294de0ee8c1dac338a9fdd377d2d24ea338accc2da2",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/198",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:muzdalifah-dhikr:ur",
+      "locale": "ur",
+      "textSha256": "a3a9d5a02b9a1d878c8194bf451fc5441420438e45d17da9929d3a0c7df57a81",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/2/198",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:jamarat-takbir",
+      "locale": "ar",
+      "textSha256": "d04a8507b9759bdb5295190087582a3a8f75eef66ed74519cf859e591a1cbab5",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/bukhari:1751"
+      ],
+      "textRelation": "standard_formula_for_reported_takbir_action"
+    },
+    {
+      "itemId": "dua-meaning:jamarat-takbir:en",
+      "locale": "en",
+      "textSha256": "9a5dbf17beedc61c35bcb8af4a650a165d6cc7fe4954d4519f04a00d16699528",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/bukhari:1751"
+      ],
+      "textRelation": "standard_formula_for_reported_takbir_action"
+    },
+    {
+      "itemId": "dua-meaning:jamarat-takbir:ur",
+      "locale": "ur",
+      "textSha256": "0363353bda4164163cf78671c488804241e2560202d34156431ab2de3dd12723",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/bukhari:1751"
+      ],
+      "textRelation": "standard_formula_for_reported_takbir_action"
+    },
+    {
+      "itemId": "dua-arabic:sacrifice",
+      "locale": "ar",
+      "textSha256": "488e0c152dcdf250d776bc0d8cc351906df666322b849caa484ba6f7bf08e423",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/abudawud:2810",
+        "https://sunnah.com/muslim:1966a"
+      ],
+      "textRelation": "hadith_quotation_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:sacrifice:en",
+      "locale": "en",
+      "textSha256": "f8a9594caf0837b1fcd1a2fc6885ba413bafa35c23263176b38e973531214812",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/abudawud:2810",
+        "https://sunnah.com/muslim:1966a"
+      ],
+      "textRelation": "hadith_quotation_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:sacrifice:ur",
+      "locale": "ur",
+      "textSha256": "c6dc9860f845e1f224d4b219cdb2673a4f5a7d5b649e6bd6c6b021103a0fbafa",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://sunnah.com/abudawud:2810",
+        "https://sunnah.com/muslim:1966a"
+      ],
+      "textRelation": "hadith_quotation_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:travel",
+      "locale": "ar",
+      "textSha256": "56137b5f3cb90b7ecc96b22502f7748b63c021da552538758ba4a09199ae38a6",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/43/13-14",
+        "https://sunnah.com/muslim:1342"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:travel:en",
+      "locale": "en",
+      "textSha256": "57c762e4dfd233b500b4f2a48636bd11d2fcd22288da344b23bb5c31293c9023",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/43/13-14",
+        "https://sunnah.com/muslim:1342"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:travel:ur",
+      "locale": "ur",
+      "textSha256": "aa0ee25b649fd48a5772f32c23d87088bfaa4bc74f0d5a385c1ffab16a851f46",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/43/13-14",
+        "https://sunnah.com/muslim:1342"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:hasbunallah",
+      "locale": "ar",
+      "textSha256": "cab95be0432ae3dca5f34e96908c2c9197fd3f113eeca88974264e166663b4fd",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/3/173"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:hasbunallah:en",
+      "locale": "en",
+      "textSha256": "b06f8900c3a66a13125cd008e7d34fbab390f30703e44f4a16e9490016ed5b7b",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/3/173"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:hasbunallah:ur",
+      "locale": "ur",
+      "textSha256": "0c23257ae4912deb37a63af586f9ab3151fce7b49cffecefb6bf780fde8d11e9",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/3/173"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:yunus",
+      "locale": "ar",
+      "textSha256": "3821d92c41a6b36dab9f70a5acd128c7c275b369dc325a66f1d2b24e68c2397f",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/21/87"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:yunus:en",
+      "locale": "en",
+      "textSha256": "7ed08892d1abaaafca2eb90cfb8f67fbcb39f315aafebad9675a60d6df7a6c7d",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/21/87"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:yunus:ur",
+      "locale": "ur",
+      "textSha256": "d2da53d59867e552f98a3236dac64adce8e5421cf002aecf8acdbe444ff1ad9c",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/21/87"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-arabic:steadfast-heart",
+      "locale": "ar",
+      "textSha256": "6f92b3be226ed48c6c522518004b035b1c4c456795dcffb96703e1c5133b7831",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/3/8"
+      ],
+      "textRelation": "quran_full_verse"
+    },
+    {
+      "itemId": "dua-meaning:steadfast-heart:en",
+      "locale": "en",
+      "textSha256": "d7a3fea3f4cba06d7b70dc25276315340a29eac99f4bc251e07f2156e565613b",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/3/8"
+      ],
+      "textRelation": "quran_full_verse"
+    },
+    {
+      "itemId": "dua-meaning:steadfast-heart:ur",
+      "locale": "ur",
+      "textSha256": "451d8c6be6997dfdd2c66ef1b6bf858460d06dcd1679fcc1788f7720c4d68e93",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/3/8"
+      ],
+      "textRelation": "quran_full_verse"
+    },
+    {
+      "itemId": "dua-arabic:parents",
+      "locale": "ar",
+      "textSha256": "f17e1178c89167ca9dd28df654f780750f8fc893af8378fe35d71d073ea3965c",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/17/24"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:parents:en",
+      "locale": "en",
+      "textSha256": "3c4be3057f3f90130709f7b6526ac55e7f95ff0ab47dc68bc61fc1155102ae1a",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/17/24"
+      ],
+      "textRelation": "quran_excerpt"
+    },
+    {
+      "itemId": "dua-meaning:parents:ur",
+      "locale": "ur",
+      "textSha256": "f2479ac3cc93d972e112f2ea62494765fc6f1195fd1aac5668c7a43ae955ed72",
+      "basis": "source_verified_quotation",
+      "ownerDecision": "2026-12-13-source-verified-core-duas",
+      "verifiedBy": "OpenAI ChatGPT research",
+      "verifiedOn": "2026-12-13",
+      "status": "source_verified",
+      "sourceRefs": [
+        "https://quran.com/17/24"
+      ],
+      "textRelation": "quran_excerpt"
+    }
+  ]
+}

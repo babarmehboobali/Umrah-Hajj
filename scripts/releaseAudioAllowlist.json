@@ -1,0 +1,4 @@
+{
+  "comment": "ISL fix r5: audio files a distributable build may contain (scripts/postBundleContentGate.js). Each entry: {\"file\": \"<name>\", \"sha256\": \"<hex>\", \"source\": \"<licence evidence>\"}. Empty: release builds ship no audio (owner decision 2026-12-08, item 1).",
+  "audio": []
+}

@@ -1,0 +1,8 @@
+{
+  "id": "hajj",
+  "package": "com.smartpathapps.umrahoffline",
+  "title": "Hajj & Umrah Offline Chat & Assistance",
+  "backgroundColor": "#031B40",
+  "imageWidth": 220,
+  "assets": "./assets/launch-branding"
+}

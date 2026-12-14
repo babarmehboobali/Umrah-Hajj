@@ -1,0 +1,17 @@
+{
+  "_readme": "Hajj & Umrah Offline Chat PRODUCTION AdMob IDs. ANDROID is filled with the real IDs from the user's AdMob account (public ad IDs, not secrets). iOS stays REPLACE_ME until an iOS build is made; the Android production build validates ANDROID only. Build with UMRAH_ADS=production (Android). The rewarded unit grants 'remove_ads_6h' (+6h, no SSV); the +6h stacking and 24h cap are enforced in-app.",
+  "android": {
+    "appId": "ca-app-pub-1235513372019694~7909630120",
+    "banner": "ca-app-pub-1235513372019694/4887433856",
+    "interstitial": "ca-app-pub-1235513372019694/5283466780",
+    "appOpen": "ca-app-pub-1235513372019694/2058537648",
+    "rewarded": "ca-app-pub-1235513372019694/5527009363"
+  },
+  "ios": {
+    "appId": "REPLACE_ME",
+    "banner": "REPLACE_ME",
+    "interstitial": "REPLACE_ME",
+    "appOpen": "REPLACE_ME",
+    "rewarded": "REPLACE_ME"
+  }
+}

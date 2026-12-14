@@ -1,0 +1,23 @@
+/** SmartPath Unified Mesh — core library. See docs/02_shared_mesh_protocol/PROTOCOL.md. */
+export const UMESH_CORE_VERSION = '0.1.0';
+export * from './bytes';
+export * from './crypto';
+export * from './identity';
+export * from './envelope';
+export * from './handshake';
+export * from './seen';
+export * from './bloom';
+export * from './participation';
+export * from './carry';
+export * from './routing';
+export * from './delegation';
+export * from './node';
+export * from './hubclient';
+export * from './session';
+export * from './transfer';
+export * from './direct';
+export * from './webrtc';
+export * from './pathselect';
+export * from './providers';
+export * from './quota';
+export * from './bootstrap';

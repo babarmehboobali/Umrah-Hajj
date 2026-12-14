@@ -1,0 +1,6 @@
+{
+  "name": "smartpath-release-verifier",
+  "private": true,
+  "type": "commonjs",
+  "description": "Independent release verifier. No dependencies. Run only through ./rv (never through npm)."
+}

@@ -1,0 +1,37 @@
+// Local Expo module for a host app. Nothing is compiled natively: libinfoengine.so ships in src/main/jniLibs, but
+// only in builds made with EXPO_PUBLIC_SMARTPATH_ENGINE=1 exported (the same build-time flag the app's JS reads).
+// Other builds carry just this module's small Kotlin layer, which reports isAvailable() = false, and redistribute
+// neither the engine binary nor the third-party code linked into it. Expo's .env files are not seen by Gradle:
+// export the variable in the shell for a QA build.
+def smartpathEngineEnabled = System.getenv('EXPO_PUBLIC_SMARTPATH_ENGINE') == '1'
+
+apply plugin: 'com.android.library'
+apply plugin: 'org.jetbrains.kotlin.android'
+
+group = 'com.smartpathapps.sdk.infoengine'
+version = '0.1.0'
+
+android {
+  namespace 'com.smartpathapps.sdk.infoengine.rn'
+  compileSdk 37
+  defaultConfig {
+    minSdk 26
+    targetSdk 36
+    consumerProguardFiles 'consumer-rules.pro'
+  }
+  packagingOptions {
+    jniLibs { useLegacyPackaging = false }
+  }
+  sourceSets {
+    main { jniLibs.srcDirs = smartpathEngineEnabled ? ['src/main/jniLibs'] : [] }
+  }
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+  kotlinOptions { jvmTarget = '17' }
+}
+
+dependencies {
+  implementation project(':expo-modules-core')
+}
